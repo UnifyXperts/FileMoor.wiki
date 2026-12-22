@@ -5,3 +5,7 @@
 - [Options](Options)
 - [Common Problems](Common-Problems)
 
+**Legal**
+
+- [Terms of Service](Terms-of-Service)
+- [Privacy Policy](Privacy-Policy)
