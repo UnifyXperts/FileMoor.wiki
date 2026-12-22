@@ -14,6 +14,8 @@ Open **FileMoor** in the desk and click **Set Up a Storage**. If the site has a 
 | Automation | Turn on the daily check, backups, the archive or large uploads. All are optional. |
 | Review | Click **Check and Finish**. |
 
+![Step 2, the bucket, with the steps for Amazon S3](images/setup-bucket.png)
+
 ![Step 7, the review](images/setup-saved.png)
 
 The check finds the bucket, uploads a test file, reads it, makes sure that a stranger cannot open private files, and deletes the test file. The storage turns on only when the check passes.
